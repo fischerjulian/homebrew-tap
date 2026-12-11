@@ -11,6 +11,10 @@ class Tempodon < Formula
       url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.1.2/tempodon-v#{version}-aarch64-apple-darwin.tar.gz"
       sha256 "6bc87fb645b8e85358a3b4255c6cc2e59134284ba6f1835b8227db55b42ad1e2"
     end
+    on_intel do
+      url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.1.2/tempodon-v#{version}-x86_64-apple-darwin.tar.gz"
+      sha256 "3c492a05d08d7e06c83cdba1685daaff3c25bce1e76d69325601ddc039f16da5"
+    end
   end
 
   bottle do
@@ -19,6 +23,10 @@ class Tempodon < Formula
     sha256 cellar: :any_skip_relocation, arm64_sequoia: "511aabcdb3f20ccba8fc874197e54ea1fa29e7dcbe8a2f0921e9d3be258a1b28"
     sha256 cellar: :any_skip_relocation, arm64_tahoe: "511aabcdb3f20ccba8fc874197e54ea1fa29e7dcbe8a2f0921e9d3be258a1b28"
     sha256 cellar: :any_skip_relocation, arm64_golden_gate: "511aabcdb3f20ccba8fc874197e54ea1fa29e7dcbe8a2f0921e9d3be258a1b28"
+    sha256 cellar: :any_skip_relocation, sonoma: "23d57f510c35e907dc2a58487660c4694e25d17ded6fda9d57ef6fd3efbffd5a"
+    sha256 cellar: :any_skip_relocation, sequoia: "23d57f510c35e907dc2a58487660c4694e25d17ded6fda9d57ef6fd3efbffd5a"
+    sha256 cellar: :any_skip_relocation, tahoe: "23d57f510c35e907dc2a58487660c4694e25d17ded6fda9d57ef6fd3efbffd5a"
+    sha256 cellar: :any_skip_relocation, golden_gate: "23d57f510c35e907dc2a58487660c4694e25d17ded6fda9d57ef6fd3efbffd5a"
 
   end
 
