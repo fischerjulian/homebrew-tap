@@ -1,32 +1,32 @@
-# Homebrew Formula for Tempodon (v0.2.0)
+# Homebrew Formula for Tempodon (v0.3.0)
 # Published via scripts/release/publish-homebrew.sh (github)
 class Tempodon < Formula
   desc "Pure-Rust spatio-temporal, time-series, and streaming DBMS (PGWire + Flight SQL)"
   homepage "https://tempodon.io"
-  version "0.2.0"
+  version "0.3.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.2.0/tempodon-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "af82c6774b82ac1c3501d4f18d8ade683f2dfc75b7d4441f7098c9103301f207"
+      url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.3.0/tempodon-v#{version}-aarch64-apple-darwin.tar.gz"
+      sha256 "72d2cb89f0726e238165d563e8f83a5f5745edefdeb5db1f99cee1fe85881f75"
     end
     on_intel do
-      url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.2.0/tempodon-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "7df5b3134cc6608429932550dc2b9692773966fc911d74ab1ee2179d80eb5ff4"
+      url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.3.0/tempodon-v#{version}-x86_64-apple-darwin.tar.gz"
+      sha256 "239e3103dcf0720a2f6fcf1616b24061190769d1892ae3103d8ba4ec05fd03f0"
     end
   end
 
   bottle do
-    root_url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "4e6fb7989b7c6a221139aac258faa40c2b06e5de60f4bfddd38e3e04edf3d425"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4e6fb7989b7c6a221139aac258faa40c2b06e5de60f4bfddd38e3e04edf3d425"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "4e6fb7989b7c6a221139aac258faa40c2b06e5de60f4bfddd38e3e04edf3d425"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4e6fb7989b7c6a221139aac258faa40c2b06e5de60f4bfddd38e3e04edf3d425"
-    sha256 cellar: :any_skip_relocation, sonoma: "0b07465fcb2690bdfb8703e37f872181ccd3eb600b39010309b6ba450250774d"
-    sha256 cellar: :any_skip_relocation, sequoia: "0b07465fcb2690bdfb8703e37f872181ccd3eb600b39010309b6ba450250774d"
-    sha256 cellar: :any_skip_relocation, tahoe: "0b07465fcb2690bdfb8703e37f872181ccd3eb600b39010309b6ba450250774d"
-    sha256 cellar: :any_skip_relocation, golden_gate: "0b07465fcb2690bdfb8703e37f872181ccd3eb600b39010309b6ba450250774d"
+    root_url "https://github.com/fischerjulian/homebrew-tap/releases/download/v0.3.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "02794e8e4e2d81109b05c48edb8490aa5971edeeec472eed52ebfdccedf9a4f5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "02794e8e4e2d81109b05c48edb8490aa5971edeeec472eed52ebfdccedf9a4f5"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "02794e8e4e2d81109b05c48edb8490aa5971edeeec472eed52ebfdccedf9a4f5"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "02794e8e4e2d81109b05c48edb8490aa5971edeeec472eed52ebfdccedf9a4f5"
+    sha256 cellar: :any_skip_relocation, sonoma: "72e7d331da20d64af334449643fe1af54be7a91a6e40ab3461a80684545cfaf1"
+    sha256 cellar: :any_skip_relocation, sequoia: "72e7d331da20d64af334449643fe1af54be7a91a6e40ab3461a80684545cfaf1"
+    sha256 cellar: :any_skip_relocation, tahoe: "72e7d331da20d64af334449643fe1af54be7a91a6e40ab3461a80684545cfaf1"
+    sha256 cellar: :any_skip_relocation, golden_gate: "72e7d331da20d64af334449643fe1af54be7a91a6e40ab3461a80684545cfaf1"
 
   end
 
